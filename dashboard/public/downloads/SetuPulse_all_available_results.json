@@ -1,0 +1,557 @@
+{
+  "project": "SetuPulse",
+  "test_site": "Bandra-Worli Sea Link (Rajiv Gandhi Sea Link), Mumbai",
+  "generated_at_utc": "2026-08-02T04:48:40.525820+00:00",
+  "live_catalog": {
+    "queried_at_utc": "2026-08-02T04:48:38.392948+00:00",
+    "query_url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=NISAR_L2_GUNW_PROVISIONAL_V1&bounding_box=72.75%2C18.95%2C72.95%2C19.15&page_size=200",
+    "count": 3,
+    "granules": [
+      {
+        "producer_granule_id": "NISAR_L2_PR_GUNW_023_113_A_011_024_4000_SH_20260622T003449_20260622T003524_20260704T003449_20260704T003523_P05023_N_F_J_001",
+        "time_start": "2026-06-22T00:34:49.000Z",
+        "time_end": "2026-07-04T00:35:23.999Z",
+        "reported_size_mib": 2255.253183364868
+      },
+      {
+        "producer_granule_id": "NISAR_L2_PR_GUNW_024_034_D_079_025_4000_SH_20260628T134239_20260628T134314_20260710T134239_20260710T134313_P05023_N_F_J_001",
+        "time_start": "2026-06-28T13:42:39.000Z",
+        "time_end": "2026-07-10T13:43:13.999Z",
+        "reported_size_mib": 2239.535385131836
+      },
+      {
+        "producer_granule_id": "NISAR_L2_PR_GUNW_025_034_D_079_026_4000_SH_20260710T134239_20260710T134313_20260722T134238_20260722T134313_P05023_N_F_J_001",
+        "time_start": "2026-07-10T13:42:39.000Z",
+        "time_end": "2026-07-22T13:43:13.999Z",
+        "reported_size_mib": 2231.5815896987915
+      }
+    ]
+  },
+  "catalog_completeness": {
+    "catalog_count": 3,
+    "local_count": 3,
+    "missing_count": 0,
+    "missing_ids": [],
+    "status": "COMPLETE_ALL_CATALOGUED_PRODUCTS_USED"
+  },
+  "input_files": [
+    {
+      "label": "22 Jun-04 Jul 2026",
+      "orbit": "Ascending",
+      "file": "NISAR_L2_PR_GUNW_023_113_A_011_024_4000_SH_20260622T003449_20260622T003524_20260704T003449_20260704T003523_P05023_N_F_J_001.h5",
+      "bytes": 2357198848,
+      "qa": {
+        "available": true,
+        "file": "NISAR_L2_PR_GUNW_023_113_A_011_024_4000_SH_20260622T003449_20260622T003524_20260704T003449_20260704T003523_P05023_N_F_J_001_QA_SUMMARY.csv",
+        "checks": 24,
+        "pass_count": 23,
+        "fail_count": 1,
+        "failed_checks": [
+          "Passes all `identification` group checks?"
+        ]
+      }
+    },
+    {
+      "label": "28 Jun-10 Jul 2026",
+      "orbit": "Descending",
+      "file": "NISAR_L2_PR_GUNW_024_034_D_079_025_4000_SH_20260628T134239_20260628T134314_20260710T134239_20260710T134313_P05023_N_F_J_001.h5",
+      "bytes": 2340421632,
+      "qa": {
+        "available": true,
+        "file": "NISAR_L2_PR_GUNW_024_034_D_079_025_4000_SH_20260628T134239_20260628T134314_20260710T134239_20260710T134313_P05023_N_F_J_001_QA_SUMMARY.csv",
+        "checks": 24,
+        "pass_count": 23,
+        "fail_count": 1,
+        "failed_checks": [
+          "Passes all `identification` group checks?"
+        ]
+      }
+    },
+    {
+      "label": "10 Jul-22 Jul 2026",
+      "orbit": "Descending",
+      "file": "NISAR_L2_PR_GUNW_025_034_D_079_026_4000_SH_20260710T134239_20260710T134313_20260722T134238_20260722T134313_P05023_N_F_J_001.h5",
+      "bytes": 2332033024,
+      "qa": {
+        "available": true,
+        "file": "NISAR_L2_PR_GUNW_025_034_D_079_026_4000_SH_20260710T134239_20260710T134313_20260722T134238_20260722T134313_P05023_N_F_J_001_QA_SUMMARY.csv",
+        "checks": 24,
+        "pass_count": 23,
+        "fail_count": 1,
+        "failed_checks": [
+          "Passes all `identification` group checks?"
+        ]
+      }
+    }
+  ],
+  "thresholds": {
+    "reference_coherence_min": 0.35,
+    "bridge_coherence_min": 0.3,
+    "ionosphere_uncertainty_max_rad": 2.0,
+    "all_pair_bin_anomaly": "absolute bridge-centred bin residual exceeds max(10 mm, 2x pair control robust sigma) in every product",
+    "aggregation_widths_m": [
+      100.0,
+      150.0,
+      200.0,
+      300.0,
+      400.0
+    ]
+  },
+  "pairs": [
+    {
+      "file": "NISAR_L2_PR_GUNW_023_113_A_011_024_4000_SH_20260622T003449_20260622T003524_20260704T003449_20260704T003523_P05023_N_F_J_001.h5",
+      "label": "22 Jun-04 Jul 2026",
+      "reference_start": "2026-06-22T00:34:49.000000000",
+      "secondary_start": "2026-07-04T00:34:49.000000000",
+      "orbit_pass_direction": "Ascending",
+      "look_direction": "Left",
+      "center_frequency_hz": 1239000000.0,
+      "wavelength_m": 0.2419632429378531,
+      "wrapped_half_cycle_limit_mm": 60.49081073446328,
+      "dominant_connected_component": 1,
+      "reference_pixels_before_robust_filter": 3128,
+      "reference_pixels_after_robust_filter": 2879,
+      "reference_sigma_80m_mm": 5.782654223551481,
+      "unwrapped_bridge_corridor_pixels": 144,
+      "valid_unwrapped_bridge_pixels": 34,
+      "valid_unwrapped_bridge_fraction": 0.2361111111111111,
+      "wrapped_bridge_corridor_pixels": 1157,
+      "valid_wrapped_bridge_pixels": 547,
+      "valid_wrapped_bridge_fraction": 0.4727744165946413,
+      "wrapped_bridge_coherence_median": 0.2923737168312073,
+      "wrapped_bridge_residual_median_mm": 0.3109982890607145,
+      "wrapped_bridge_residual_robust_sigma_mm": 13.130375783612877,
+      "wrapped_control_residual_median_mm": 0.5531053235688108,
+      "wrapped_control_residual_robust_sigma_mm": 7.983696218849409,
+      "single_pair_local_anomaly_clusters_ge_4_pixels": 6,
+      "largest_single_pair_local_anomaly_cluster_pixels": 29,
+      "phase_screen_p5_p95_ranges_rad": {
+        "hydrostaticTroposphericPhaseScreen": 0.0403086482348603,
+        "wetTroposphericPhaseScreen": 0.39702956231806397,
+        "slantRangeSolidEarthTidesPhase": 0.04507593498405349
+      },
+      "perpendicular_baseline_at_bridge_midpoint_m": -0.49728961619506645,
+      "twenty_metre_deck_height_error_equivalent_mm": 0.014579918936319458
+    },
+    {
+      "file": "NISAR_L2_PR_GUNW_024_034_D_079_025_4000_SH_20260628T134239_20260628T134314_20260710T134239_20260710T134313_P05023_N_F_J_001.h5",
+      "label": "28 Jun-10 Jul 2026",
+      "reference_start": "2026-06-28T13:42:39.000000000",
+      "secondary_start": "2026-07-10T13:42:39.000000000",
+      "orbit_pass_direction": "Descending",
+      "look_direction": "Left",
+      "center_frequency_hz": 1239000000.0,
+      "wavelength_m": 0.2419632429378531,
+      "wrapped_half_cycle_limit_mm": 60.49081073446328,
+      "dominant_connected_component": 2,
+      "reference_pixels_before_robust_filter": 3079,
+      "reference_pixels_after_robust_filter": 3062,
+      "reference_sigma_80m_mm": 4.726842030011152,
+      "unwrapped_bridge_corridor_pixels": 144,
+      "valid_unwrapped_bridge_pixels": 14,
+      "valid_unwrapped_bridge_fraction": 0.09722222222222222,
+      "wrapped_bridge_corridor_pixels": 1157,
+      "valid_wrapped_bridge_pixels": 426,
+      "valid_wrapped_bridge_fraction": 0.3681936041486603,
+      "wrapped_bridge_coherence_median": 0.2552368640899658,
+      "wrapped_bridge_residual_median_mm": -11.009610208177595,
+      "wrapped_bridge_residual_robust_sigma_mm": 9.019444222777201,
+      "wrapped_control_residual_median_mm": 0.2527125775113909,
+      "wrapped_control_residual_robust_sigma_mm": 5.784515080593309,
+      "single_pair_local_anomaly_clusters_ge_4_pixels": 2,
+      "largest_single_pair_local_anomaly_cluster_pixels": 8,
+      "phase_screen_p5_p95_ranges_rad": {
+        "hydrostaticTroposphericPhaseScreen": 0.02744358305853367,
+        "wetTroposphericPhaseScreen": 0.14858939828111506,
+        "slantRangeSolidEarthTidesPhase": 0.03845363328826945
+      },
+      "perpendicular_baseline_at_bridge_midpoint_m": 11.075716037598703,
+      "twenty_metre_deck_height_error_equivalent_mm": 0.36439276154005723
+    },
+    {
+      "file": "NISAR_L2_PR_GUNW_025_034_D_079_026_4000_SH_20260710T134239_20260710T134313_20260722T134238_20260722T134313_P05023_N_F_J_001.h5",
+      "label": "10 Jul-22 Jul 2026",
+      "reference_start": "2026-07-10T13:42:39.000000000",
+      "secondary_start": "2026-07-22T13:42:38.000000000",
+      "orbit_pass_direction": "Descending",
+      "look_direction": "Left",
+      "center_frequency_hz": 1239000000.0,
+      "wavelength_m": 0.2419632429378531,
+      "wrapped_half_cycle_limit_mm": 60.49081073446328,
+      "dominant_connected_component": 2,
+      "reference_pixels_before_robust_filter": 3255,
+      "reference_pixels_after_robust_filter": 3178,
+      "reference_sigma_80m_mm": 4.082599478676315,
+      "unwrapped_bridge_corridor_pixels": 144,
+      "valid_unwrapped_bridge_pixels": 17,
+      "valid_unwrapped_bridge_fraction": 0.11805555555555555,
+      "wrapped_bridge_corridor_pixels": 1157,
+      "valid_wrapped_bridge_pixels": 512,
+      "valid_wrapped_bridge_fraction": 0.442523768366465,
+      "wrapped_bridge_coherence_median": 0.2755933403968811,
+      "wrapped_bridge_residual_median_mm": -6.771701985702944,
+      "wrapped_bridge_residual_robust_sigma_mm": 8.732351677430607,
+      "wrapped_control_residual_median_mm": 0.2565230691529742,
+      "wrapped_control_residual_robust_sigma_mm": 5.5653813545747255,
+      "single_pair_local_anomaly_clusters_ge_4_pixels": 5,
+      "largest_single_pair_local_anomaly_cluster_pixels": 8,
+      "phase_screen_p5_p95_ranges_rad": {
+        "hydrostaticTroposphericPhaseScreen": 0.047163887027224405,
+        "wetTroposphericPhaseScreen": 0.7081499525135735,
+        "slantRangeSolidEarthTidesPhase": 0.013195372402358796
+      },
+      "perpendicular_baseline_at_bridge_midpoint_m": 30.9081933221935,
+      "twenty_metre_deck_height_error_equivalent_mm": 1.016916248139969
+    }
+  ],
+  "analysis": {
+    "orbit_groups": {
+      "Ascending": [
+        "22 Jun-04 Jul 2026"
+      ],
+      "Descending": [
+        "28 Jun-10 Jul 2026",
+        "10 Jul-22 Jul 2026"
+      ]
+    },
+    "descending_repeatability": {
+      "common_valid_wrapped_bridge_pixels": 310,
+      "common_pixel_pearson_r": -0.004877532618281697,
+      "common_pixel_spearman_r": -0.3000746206281224,
+      "pair_bridge_medians_mm": [
+        -11.009610208177595,
+        -6.771701985702944
+      ],
+      "localized_anomaly_thresholds_mm": [
+        17.353545241779926,
+        16.696144063724176
+      ],
+      "repeatable_same_sign_anomaly_pixels": 8,
+      "repeatable_anomaly_clusters_ge_4_pixels": 0,
+      "largest_repeatable_anomaly_cluster_pixels": 0,
+      "chainage_bin_width_m": 200.0,
+      "bridge_chain_length_m": 3985.647660098899,
+      "chainage_bins_with_both_pairs": 20,
+      "total_chainage_bins": 20,
+      "chainage_coverage_fraction": 1.0,
+      "repeatable_anomalous_chainage_bins": 0,
+      "repeatable_anomalous_chainage_centres_m": [],
+      "hotspot_detected": false,
+      "weak_sensitivity_candidate": true,
+      "weak_100m_bin_candidate_centres_m": [
+        3650.0
+      ],
+      "weak_100m_bin_candidate_coordinates_wgs84": [
+        {
+          "longitude": 72.8204889363547,
+          "latitude": 19.041401687857732
+        }
+      ],
+      "weak_100m_bin_candidate_distances_from_north_end_m": [
+        335.647660098899
+      ],
+      "coherence_threshold_sensitivity": [
+        {
+          "coherence_min": 0.25,
+          "pair_valid_pixels": [
+            597,
+            678
+          ],
+          "common_pixels": 443,
+          "pearson_r": -0.08211558197010124,
+          "repeatable_same_sign_pixels": 16,
+          "repeatable_signed_clusters_ge_4_pixels": 2,
+          "largest_repeatable_signed_cluster_pixels": 4
+        },
+        {
+          "coherence_min": 0.3,
+          "pair_valid_pixels": [
+            426,
+            512
+          ],
+          "common_pixels": 310,
+          "pearson_r": -0.004877532618281697,
+          "repeatable_same_sign_pixels": 8,
+          "repeatable_signed_clusters_ge_4_pixels": 0,
+          "largest_repeatable_signed_cluster_pixels": 0
+        },
+        {
+          "coherence_min": 0.35,
+          "pair_valid_pixels": [
+            304,
+            354
+          ],
+          "common_pixels": 208,
+          "pearson_r": -0.07576650340339608,
+          "repeatable_same_sign_pixels": 3,
+          "repeatable_signed_clusters_ge_4_pixels": 0,
+          "largest_repeatable_signed_cluster_pixels": 0
+        },
+        {
+          "coherence_min": 0.4,
+          "pair_valid_pixels": [
+            218,
+            256
+          ],
+          "common_pixels": 158,
+          "pearson_r": -0.2557376463624827,
+          "repeatable_same_sign_pixels": 1,
+          "repeatable_signed_clusters_ge_4_pixels": 0,
+          "largest_repeatable_signed_cluster_pixels": 0
+        },
+        {
+          "coherence_min": 0.45,
+          "pair_valid_pixels": [
+            160,
+            194
+          ],
+          "common_pixels": 127,
+          "pearson_r": -0.47983021256737485,
+          "repeatable_same_sign_pixels": 0,
+          "repeatable_signed_clusters_ge_4_pixels": 0,
+          "largest_repeatable_signed_cluster_pixels": 0
+        }
+      ],
+      "chainage_bin_width_sensitivity": [
+        {
+          "bin_width_m": 100.0,
+          "common_bins": 34,
+          "total_bins": 40,
+          "repeatable_anomalous_bins": 1,
+          "repeatable_anomalous_centres_m": [
+            3650.0
+          ]
+        },
+        {
+          "bin_width_m": 150.0,
+          "common_bins": 26,
+          "total_bins": 27,
+          "repeatable_anomalous_bins": 0,
+          "repeatable_anomalous_centres_m": []
+        },
+        {
+          "bin_width_m": 200.0,
+          "common_bins": 20,
+          "total_bins": 20,
+          "repeatable_anomalous_bins": 0,
+          "repeatable_anomalous_centres_m": []
+        },
+        {
+          "bin_width_m": 300.0,
+          "common_bins": 14,
+          "total_bins": 14,
+          "repeatable_anomalous_bins": 0,
+          "repeatable_anomalous_centres_m": []
+        },
+        {
+          "bin_width_m": 400.0,
+          "common_bins": 10,
+          "total_bins": 10,
+          "repeatable_anomalous_bins": 0,
+          "repeatable_anomalous_centres_m": []
+        }
+      ],
+      "verdict": "NO_REPEATABLE_LOCALIZED_HOTSPOT_IN_OBSERVED_CORRIDOR"
+    },
+    "pairwise_200m_profile_correlations": [
+      {
+        "first_pair": "22 Jun-04 Jul 2026",
+        "first_orbit": "Ascending",
+        "second_pair": "28 Jun-10 Jul 2026",
+        "second_orbit": "Descending",
+        "common_200m_bins": 20,
+        "pearson_r": -0.1848459978988381
+      },
+      {
+        "first_pair": "22 Jun-04 Jul 2026",
+        "first_orbit": "Ascending",
+        "second_pair": "10 Jul-22 Jul 2026",
+        "second_orbit": "Descending",
+        "common_200m_bins": 20,
+        "pearson_r": 0.3588481822688032
+      },
+      {
+        "first_pair": "28 Jun-10 Jul 2026",
+        "first_orbit": "Descending",
+        "second_pair": "10 Jul-22 Jul 2026",
+        "second_orbit": "Descending",
+        "common_200m_bins": 20,
+        "pearson_r": -0.0849258186072487
+      }
+    ],
+    "aggregation_sensitivity": [
+      {
+        "bin_width_m": 100.0,
+        "common_bins": 33,
+        "total_bins": 40,
+        "all_pair_magnitude_anomalous_bins": 1,
+        "all_pair_magnitude_anomalous_centres_m": [
+          3650.0
+        ],
+        "all_pair_same_sign_anomalous_bins": 0,
+        "all_pair_same_sign_anomalous_centres_m": []
+      },
+      {
+        "bin_width_m": 150.0,
+        "common_bins": 26,
+        "total_bins": 27,
+        "all_pair_magnitude_anomalous_bins": 0,
+        "all_pair_magnitude_anomalous_centres_m": [],
+        "all_pair_same_sign_anomalous_bins": 0,
+        "all_pair_same_sign_anomalous_centres_m": []
+      },
+      {
+        "bin_width_m": 200.0,
+        "common_bins": 20,
+        "total_bins": 20,
+        "all_pair_magnitude_anomalous_bins": 0,
+        "all_pair_magnitude_anomalous_centres_m": [],
+        "all_pair_same_sign_anomalous_bins": 0,
+        "all_pair_same_sign_anomalous_centres_m": []
+      },
+      {
+        "bin_width_m": 300.0,
+        "common_bins": 14,
+        "total_bins": 14,
+        "all_pair_magnitude_anomalous_bins": 0,
+        "all_pair_magnitude_anomalous_centres_m": [],
+        "all_pair_same_sign_anomalous_bins": 0,
+        "all_pair_same_sign_anomalous_centres_m": []
+      },
+      {
+        "bin_width_m": 400.0,
+        "common_bins": 10,
+        "total_bins": 10,
+        "all_pair_magnitude_anomalous_bins": 0,
+        "all_pair_magnitude_anomalous_centres_m": [],
+        "all_pair_same_sign_anomalous_bins": 0,
+        "all_pair_same_sign_anomalous_centres_m": []
+      }
+    ],
+    "anchored_100m_candidate_centres_m": [
+      3650.0
+    ],
+    "moving_window_sensitivity": [
+      {
+        "window_width_m": 80.0,
+        "step_m": 20.0,
+        "tested_windows": 196,
+        "all_pair_magnitude_hit_windows": 2,
+        "hit_centres_m": [
+          3660.0,
+          3680.0
+        ],
+        "all_pair_same_sign_hit_windows": 0,
+        "same_sign_hit_centres_m": []
+      },
+      {
+        "window_width_m": 100.0,
+        "step_m": 20.0,
+        "tested_windows": 195,
+        "all_pair_magnitude_hit_windows": 3,
+        "hit_centres_m": [
+          3650.0,
+          3670.0,
+          3690.0
+        ],
+        "all_pair_same_sign_hit_windows": 0,
+        "same_sign_hit_centres_m": []
+      },
+      {
+        "window_width_m": 120.0,
+        "step_m": 20.0,
+        "tested_windows": 194,
+        "all_pair_magnitude_hit_windows": 2,
+        "hit_centres_m": [
+          3660.0,
+          3680.0
+        ],
+        "all_pair_same_sign_hit_windows": 0,
+        "same_sign_hit_centres_m": []
+      },
+      {
+        "window_width_m": 150.0,
+        "step_m": 20.0,
+        "tested_windows": 192,
+        "all_pair_magnitude_hit_windows": 0,
+        "hit_centres_m": [],
+        "all_pair_same_sign_hit_windows": 0,
+        "same_sign_hit_centres_m": []
+      },
+      {
+        "window_width_m": 200.0,
+        "step_m": 20.0,
+        "tested_windows": 190,
+        "all_pair_magnitude_hit_windows": 0,
+        "hit_centres_m": [],
+        "all_pair_same_sign_hit_windows": 0,
+        "same_sign_hit_centres_m": []
+      }
+    ],
+    "all_pair_candidates": [
+      {
+        "chainage_from_worli_m": 3670.0,
+        "distance_from_bandra_end_m": 315.647660098899,
+        "longitude": 72.82065765131033,
+        "latitude": 19.0414846753947,
+        "observations": [
+          {
+            "pair": "22 Jun-04 Jul 2026",
+            "orbit": "Ascending",
+            "bin_median_residual_mm": -30.253514763321096,
+            "bridge_centered_local_residual_mm": -30.56451305238181,
+            "anomaly_threshold_mm": 15.967392437698818,
+            "coherent_pixels": 18,
+            "median_coherence": 0.40447601675987244,
+            "los_geometry": {
+              "east_coefficient": 0.6694888955012401,
+              "north_coefficient": 0.1552133051936554,
+              "up_coefficient_magnitude": 0.7264251267761065,
+              "incidence_angle_deg": 43.4124689582499
+            }
+          },
+          {
+            "pair": "28 Jun-10 Jul 2026",
+            "orbit": "Descending",
+            "bin_median_residual_mm": 8.863386513711921,
+            "bridge_centered_local_residual_mm": 19.872996721889514,
+            "anomaly_threshold_mm": 11.569030161186618,
+            "coherent_pixels": 6,
+            "median_coherence": 0.32192640006542206,
+            "los_geometry": {
+              "east_coefficient": -0.6176859124270417,
+              "north_coefficient": 0.17448021790281387,
+              "up_coefficient_magnitude": 0.7668250958982752,
+              "incidence_angle_deg": 39.93036496710273
+            }
+          },
+          {
+            "pair": "10 Jul-22 Jul 2026",
+            "orbit": "Descending",
+            "bin_median_residual_mm": 10.495241967284393,
+            "bridge_centered_local_residual_mm": 17.266943952987337,
+            "anomaly_threshold_mm": 11.130762709149451,
+            "coherent_pixels": 5,
+            "median_coherence": 0.3282514214515686,
+            "los_geometry": {
+              "east_coefficient": -0.6176763454873382,
+              "north_coefficient": 0.1744813327487308,
+              "up_coefficient_magnitude": 0.7668325682769802,
+              "incidence_angle_deg": 39.92969793483465
+            }
+          }
+        ],
+        "ascending_descending_sign_reversal_matches_east_los_reversal": true,
+        "interpretation": "Persistent at 100 m scale in all three products, with ascending/descending sign reversal matching the east-LOS reversal. Compatible with east-west/thermal response or a geometry-dependent artefact; not evidence of vertical damage."
+      }
+    ],
+    "robust_anomaly_detected": false,
+    "verdict": "WEAK_GEOMETRY_SENSITIVE_NORTH_APPROACH_CANDIDATE_MORE_DATES_REQUIRED"
+  },
+  "interpretation": {
+    "primary_claim": "One weak 100 m north-approach candidate persists in magnitude across every available product.",
+    "falsification": "It does not persist at 150-400 m aggregation and cannot be classified as damage.",
+    "geometry_clue": "Its phase sign reverses between ascending and descending observations together with the east LOS coefficient, favouring east-west/thermal response or a geometry artefact over a vertical-motion interpretation.",
+    "not_a_claim": "The result is not a bridge safety assessment."
+  }
+}

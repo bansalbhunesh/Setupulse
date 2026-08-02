@@ -1,0 +1,10 @@
+h5py>=3.14
+earthaccess>=0.15
+matplotlib>=3.10
+numpy>=2.2
+pyproj>=3.7
+pyshp==2.3.1
+rasterio>=1.4
+requests>=2.32
+scipy>=1.15
+shapely>=2.1

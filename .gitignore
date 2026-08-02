@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# JavaScript
+node_modules/
+dist/
+.next/
+.vinext/
+.wrangler/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.netrc
+
+# Large downloaded Earth-observation inputs
+work/data/
+*.h5
+*.hdf5
+*.tif
+*.tiff
+*.zip
+*.tar
+*.tar.gz
+
+# Local scratch and editor files
+.DS_Store
+Thumbs.db
+*.part
+*.log
+
